@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "evolving-debugger",
+  "description": "问题排查知识库插件。自我进化：每次排查归档案例，积累越多，匹配越精准。",
+  "owner": {
+    "name": "yong",
+    "url": "https://github.com/yong"
+  },
+  "plugins": [
+    {
+      "name": "evolving-debugger",
+      "description": "问题排查知识库 + 自我进化。遵循 CLAUDE.md 排查方法论，每次排查自动归档，历史案例越多越精准。",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

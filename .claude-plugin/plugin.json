@@ -1,0 +1,9 @@
+{
+  "name": "evolving-debugger",
+  "version": "0.1.0",
+  "description": "问题排查知识库。遵循「先查日志→提假设→验证→再改代码」方法论，每次排查自动归档为案例，积累越多越精准。",
+  "author": {
+    "name": "yong",
+    "url": "https://github.com/yong"
+  }
+}
